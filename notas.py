@@ -1,3 +1,31 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Created on Mon Dec  1 18:21:47 2025
+@author: Andres Balaguera
+@input:
+    gmode refers to one of the seven greek modes, namely
+    jonico
+    dorico
+    frigio
+    lidio
+    mixolidio
+    eolico
+    locrio
+
+    a_notas_short refers to an array in which we can set one (or more) fundamental notes
+"""
+
+#------------------------------------------------------------------------------------------------------
+gmodo="locrio"
+a_notas_short=["G#"]
+#------------------------------------------------------------------------------------------------------
+#------------------------------------------------------------------------------------------------------
+#------------------------------------------------------------------------------------------------------
+#------------------------------------------------------------------------------------------------------
+
+
+
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib import cm
@@ -124,14 +152,7 @@ def print_chords(nlist, tonalidad):
 #------------------------------------------------------------------------------------------------------
 
 get_modes(modos)
-
-gmodo="eolico"
 nmodo=get_modo(gmodo) #asegura el nombre del modo
-
-
-a_notas_short=["F#"]
-
-
 
 
 for tonica in a_notas_short:
